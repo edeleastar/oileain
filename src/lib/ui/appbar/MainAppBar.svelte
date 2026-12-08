@@ -4,12 +4,15 @@
   import { currentIsland, currentView } from "#lib/runes.svelte.js";
   import Icon from "../components/Icon.svelte";
   import Separator from "../components/Separator.svelte";
+  import InfoSidebar from "./menus/InfoSidebar.svelte";
+  import CoastSidebar from "./menus/CoastSidebar.svelte";
 </script>
 
 <AppBar>
   <AppBar.Toolbar class="grid-cols-[auto_1fr_auto]">
     <AppBar.Lead>
       <div class="flex items-center gap-6">
+        <InfoSidebar />
         <Separator />
         <Icon type="oileain" height="80"></Icon>
       </div>
@@ -34,6 +37,7 @@
         view="Navigator"
       ></Icon>
       <Separator />
+      <CoastSidebar />
     </AppBar.Trail>
   </AppBar.Toolbar>
 </AppBar>
