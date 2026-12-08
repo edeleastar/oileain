@@ -25,6 +25,7 @@
     </AppBar.Headline>
     <AppBar.Trail>
       <Icon type="home" link={resolve("/")} height="64" tip="Home" view="Home"></Icon>
+      <Icon type="explorer" link={resolve("/explorer")} height="64" tip="Explorer" view="Explorer"></Icon>
       <Separator />
     </AppBar.Trail>
   </AppBar.Toolbar>
