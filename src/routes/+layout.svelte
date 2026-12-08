@@ -1,13 +1,18 @@
 <script lang="ts">
   import "./layout.css";
   import favicon from "#lib/assets/favicon.svg";
-  import type { LayoutProps } from "./$types";
-
-  let { children }: LayoutProps = $props();
+  import AppShell from "#lib/ui/appbar/AppShell.svelte";
+  let { children } = $props();
 </script>
 
 <svelte:head>
   <link rel="icon" href={favicon} />
 </svelte:head>
 
-{@render children()}
+<AppShell>
+  <div
+    class="bg-surface-100-800 border-surface-200-700 mx-2 mb-2 w-auto overflow-hidden rounded-container border p-4 sm:mx-4"
+  >
+    {@render children()}
+  </div>
+</AppShell>
