@@ -6,6 +6,7 @@
   import Separator from "../components/Separator.svelte";
   import InfoSidebar from "./menus/InfoSidebar.svelte";
   import CoastSidebar from "./menus/CoastSidebar.svelte";
+  import LayoutMenu from "./menus/LayoutMenu.svelte";
 </script>
 
 <AppBar>
@@ -37,6 +38,7 @@
         view="Navigator"
       ></Icon>
       <Separator />
+      <LayoutMenu />
       <CoastSidebar />
     </AppBar.Trail>
   </AppBar.Toolbar>
