@@ -6,7 +6,7 @@ Oileain (Irish for "islands") is a map of the islands of Ireland, running here:
 
 The island details are derived from the book [Oileain](http://www.oileain.org/) by David Walsh, used with permission. The data is served as static json from [oileain-model-2](https://github.com/edeleastar/oileain-model-2).
 
-The application is a [SvelteKit](https://svelte.dev/docs/kit/introduction) app, styled with [Skeleton](https://www.skeleton.dev/), drawing its maps with [Leaflet](https://leafletjs.com/). The source is [public on GitHub](https://github.com/edeleastar/oileain).
+The application is a [SvelteKit](https://svelte.dev/docs/kit/introduction) app, styled with [Skeleton](https://www.skeleton.dev/), drawing its maps with [Leaflet](https://leafletjs.com/) and [MapLibre](https://maplibre.org/). The source is [public on GitHub](https://github.com/edeleastar/oileain).
 
 It lets you:
 
