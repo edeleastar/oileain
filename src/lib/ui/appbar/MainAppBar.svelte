@@ -26,6 +26,13 @@
     <AppBar.Trail>
       <Icon type="home" link={resolve("/")} height="64" tip="Home" view="Home"></Icon>
       <Icon type="explorer" link={resolve("/explorer")} height="64" tip="Explorer" view="Explorer"></Icon>
+      <Icon
+        type="navigator"
+        link={resolve("/navigator/[id]", { id: "Great-Saltee-Island" })}
+        height="64"
+        tip="Navigator"
+        view="Navigator"
+      ></Icon>
       <Separator />
     </AppBar.Trail>
   </AppBar.Toolbar>
